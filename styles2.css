@@ -539,14 +539,13 @@ footer_menu {
   }
   .header {
     gap: 20px;
+    justify-content: space-around;
   }
   .header .logo {
     position: fixed;
     left: 10px;
   }
-  .header {
-    justify-content: end;
-  }
+
   .main_banner {
     height: 30%;
   }
@@ -565,9 +564,18 @@ footer_menu {
   .notification_banner {
     height: 1em;
     font-size: 0.5em;
-    line-height: 100%
+    line-height: 100%;
+  }
+  .menu {
+    display: none;
+  }
+  .header {
+    justify-content: space-between;
+  }
+  .quick_help_panel {
+    display: none;
   }
 }
 .quick_help_shrunk {
-    display: none;
+  display: none;
 }
