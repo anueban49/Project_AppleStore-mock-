@@ -26,6 +26,12 @@ img {
   height: 13px;
   object-fit: contain;
 }
+#headermenucontainer {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  padding: 1em;
+}
 #menu {
   display: none;
 }
@@ -55,7 +61,7 @@ b {
 }
 .main_banner {
   width: 100%;
-  height: 692px;
+  min-height: 50vh;
   background-position: center;
   color: white;
   display: flex;
@@ -279,6 +285,7 @@ input#poster1:checked ~ .bullets label[for="poster_1"]
   width: 100vw;
   overflow-x: auto;
   scrollbar-width: none;
+  min-width: 10vh;
 }
 .slider_box {
   width: fit-content;
@@ -382,7 +389,7 @@ input#poster1:checked ~ .bullets label[for="poster_1"]
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 768px) {
   #menu {
     display: block;
   }
@@ -396,9 +403,18 @@ input#poster1:checked ~ .bullets label[for="poster_1"]
     position: fixed;
     left: 10px;
   }
-  .header .headermenu {
-    align-items: end;
+  .header  {
+    justify-content: end;
+
   }
+  .main_banner {
+    height: 30%;
+  }
+  
 }
-@media (max-width: 390px) {
+@media (max-width: 320px) {
+  .main_banner {
+    width: 100vw;
+    height: 30%;
+  }
 }
